@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#130d0e">
+  <title>IECP — Seleção de Operadores</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="IECP início">
+      <span class="brand-mark">I<span>•</span>E</span>
+      <span><strong>IECP</strong><small>INSTITUTO EQUATORIAL DE CONTENÇÃO PARANORMAL</small></span>
+    </a>
+    <div class="top-status"><i></i> SISTEMA DE RECRUTAMENTO <b>● ONLINE</b></div>
+  </header>
+
+  <main class="shell">
+    <section class="hero">
+      <div class="eyebrow"><span></span> DEPARTAMENTO DE OPERAÇÕES · AMAPÁ</div>
+      <h1>MONTE SUA <em>EQUIPE</em></h1>
+      <p class="intro">Nem todo mundo volta da mata. Escolha com cuidado quem vai entrar nela.</p>
+      <div class="hero-stamp"><span>ARQUIVO</span><strong>07-A</strong><small>ACESSO RESTRITO</small></div>
+    </section>
+
+    <section class="dashboard">
+      <div class="section-heading">
+        <div><span class="kicker">01 / RECRUTAMENTO</span><h2>Lista de candidatos</h2></div>
+        <div class="counter"><strong id="candidateCount">0</strong><span>/ 10<br>CADASTRADOS</span></div>
+      </div>
+
+      <div class="admin-panel">
+        <label for="candidateName">NOME DO(A) CANDIDATO(A)</label>
+        <div class="add-row">
+          <input id="candidateName" type="text" maxlength="40" placeholder="Digite o nome do jogador..." autocomplete="off">
+          <button id="addCandidate" class="btn btn-primary">＋ ADICIONAR</button>
+        </div>
+        <p class="helper">O mestre pode cadastrar até 10 jogadores. A equipe final pode ter até 5 integrantes.</p>
+      </div>
+
+      <div class="list-toolbar">
+        <span>REGISTROS LOCALIZADOS</span>
+        <button id="clearAll" class="text-button">LIMPAR LISTA</button>
+      </div>
+      <div id="candidateList" class="candidate-grid">
+        <div class="empty-state"><span>✳</span><strong>NENHUM CANDIDATO REGISTRADO</strong><small>Adicione os jogadores para iniciar a seleção.</small></div>
+      </div>
+    </section>
+
+    <aside class="team-panel">
+      <div class="team-top">
+        <div><span class="kicker">02 / FORMAÇÃO</span><h2>Equipe designada</h2></div>
+        <div class="team-count"><strong id="teamCount">0</strong><span>/ 5</span></div>
+      </div>
+      <p class="team-description">Selecione os candidatos autorizados a participar da próxima operação.</p>
+      <div class="slots" id="teamSlots">
+        <div class="slot empty"><span>01</span><i>Vaga disponível</i></div>
+        <div class="slot empty"><span>02</span><i>Vaga disponível</i></div>
+        <div class="slot empty"><span>03</span><i>Vaga disponível</i></div>
+        <div class="slot empty"><span>04</span><i>Vaga disponível</i></div>
+        <div class="slot empty"><span>05</span><i>Vaga disponível</i></div>
+      </div>
+      <div class="team-actions">
+        <button id="randomTeam" class="btn btn-outline">✧ SORTEAR EQUIPE</button>
+        <button id="confirmTeam" class="btn btn-primary">CONFIRMAR EQUIPE</button>
+      </div>
+      <p class="warning-note">⚠ A IECP não se responsabiliza por perdas, desaparecimentos ou manifestações anômalas.</p>
+    </aside>
+
+    <section class="briefing">
+      <div class="briefing-symbol">⌁</div>
+      <div><span class="kicker">NOTA DO DEPARTAMENTO</span><p>“A floresta guarda seus próprios segredos. Entrem preparados. Saiam juntos.”</p></div>
+      <span class="briefing-code">MACAPÁ · AP<br>0°02′N 51°03′W</span>
+    </section>
+  </main>
+
+  <footer><span>IECP © 2026</span><span>CONFIDENCIAL · USO INTERNO</span><span>DIVISÃO EQUATORIAL</span></footer>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
